@@ -1,7 +1,7 @@
 import tiktoken
 
 if __name__ == "__main__":
-    # Pick an encoding. "o200k_base" is used by GPT-4o-era OpenAI models;
+    # Pick an encoding, "o200k_base" is used by recent (12/2026) OpenAI models
     enc = tiktoken.get_encoding("o200k_base")
     
     text = input("Enter some text: ")
