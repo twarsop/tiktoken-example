@@ -64,3 +64,4 @@ Token count: 6
     1801 -> 'word'
 Decoded: thisisamadeupword
 ```
+Notice that the tokens don't always follow the expected words boundaries.
