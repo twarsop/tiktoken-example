@@ -2,6 +2,8 @@
 
 This repo contains a simple Python script demonstrating how input text is tokenised for input into AI models. Specifically using the [OpenAI tiktoken](https://github.com/openai/tiktoken) tokeniser library.
 
+If you want to see more information about model tokenisation I've written a blog post discussing it [here](https://tomwarsop.dev/blog/2026-12-10-what-are-ai-model-tokens.html).
+
 ## First Time Setup and Execution Instructions
 
 You can run the Python script in this example within a virtual environment so you don't have to install the `tiktoken` library globally.
